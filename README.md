@@ -1,4 +1,4 @@
-# Práctica 6 - API REST de productos
+# Práctica 8 - API REST de productos
 
 ## Cómo ejecutar
 
